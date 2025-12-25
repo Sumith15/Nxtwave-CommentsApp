@@ -1,0 +1,91 @@
+/* Write your CSS here */
+.app-container {
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.comments-container {
+  width: 80%;
+  max-width: 1100px;
+  margin-top: 50px;
+}
+
+.app-heading {
+  color: #1e293b;
+  font-family: 'Roboto';
+  font-size: 45px;
+}
+
+.comments-inputs {
+  display: flex;
+  flex-direction: column;
+}
+
+@media screen and (min-width: 768px) {
+  .comments-inputs {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+@media screen and (min-width: 768px) {
+  .form {
+    width: 40%;
+  }
+}
+
+.form-description {
+  color: #475569;
+  font-family: 'Roboto';
+  font-size: 18px;
+}
+
+.name-input, .comment-input {
+  background-color: #ffffff;
+  border: 1px solid #dee0e3;
+  border-radius: 4px;
+  padding: 10px;
+  margin-bottom: 10px;
+  outline: none;
+}
+
+.add-button {
+  background-color: #0b69ff;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  padding: 10px 20px;
+  cursor: pointer;
+  width: 120px;
+}
+
+.image {
+  width: 100%;
+  max-width: 400px;
+  margin-top: 20px;
+}
+
+.line {
+  border: 1px solid #dee0e3;
+  margin: 30px 0;
+}
+
+.comments-count {
+  background-color: #0284c7;
+  color: #ffffff;
+  padding: 2px 8px;
+  border-radius: 4px;
+  margin-right: 8px;
+}
+
+.comments-list {
+  padding-left: 0;
+  list-style-type: none;
+}
